@@ -1,5 +1,5 @@
-import { redirect } from "next/navigation";
+import LoginPage from "./login/login";
 
 export default function Home() {
-  redirect("/login");
+  return <LoginPage />;
 }
